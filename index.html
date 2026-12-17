@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Skills</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#">◆ Search Skills</a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#resources">Resources</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <p class="eyebrow">A BETTER WAY TO LEARN</p>
+  <h1>Search Skills</h1>
+  <h2>Find what you need to learn.</h2>
+  <p>Discover useful YouTube lessons, study notes and skill resources for your subject — all in one place.</p>
+
+  <form id="searchForm">
+    <input id="searchInput" type="search"
+      placeholder="Search subjects, skills or resources...">
+    <button type="submit">Search</button>
+  </form>
+  <small>YouTube Videos · Study Notes · Skill Resources</small>
+</section>
+
+<section class="section" id="subjects">
+  <h2>Explore Subjects</h2>
+  <div class="subjects">
+    <button data-category="Engineering">
+      <strong>⚙ Engineering</strong>
+      <small>B.Tech · Diploma</small>
+    </button>
+    <button data-category="12th Science">
+      <strong>⚗ 12th Science</strong>
+      <small>Physics · Chemistry · Maths</small>
+    </button>
+    <button data-category="Programming">
+      <strong>&lt;/&gt; Programming</strong>
+      <small>Java · Python · DSA</small>
+    </button>
+    <button data-category="Computer Science">
+      <strong>▣ Computer Science</strong>
+      <small>DBMS · OS · Networks</small>
+    </button>
+    <button data-category="Study Notes">
+      <strong>▤ Study Notes</strong>
+      <small>Handwritten · PDF</small>
+    </button>
+  </div>
+</section>
+
+<section class="section" id="resources">
+  <h2>Popular Resources</h2>
+  <div class="filters">
+    <button data-filter="All">All</button>
+    <button data-filter="Engineering">Engineering</button>
+    <button data-filter="12th Science">12th Science</button>
+    <button data-filter="Programming">Programming</button>
+    <button data-filter="Computer Science">Computer Science</button>
+  </div>
+
+  <div id="resourceList"></div>
+  <p id="emptyMessage" hidden>No resources found.</p>
+</section>
+
+<section class="about section" id="about">
+  <h2>Learning should be simple.</h2>
+  <p>We bring useful learning resources together so students can spend less time searching and more time building knowledge and skills.</p>
+</section>
+</main>
+
+<footer>
+  <strong>Search Skills</strong>
+  <p>Learn Today · Grow Tomorrow</p>
+  <small>© 2026 Search Skills</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
